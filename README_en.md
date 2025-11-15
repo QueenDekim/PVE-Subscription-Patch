@@ -6,6 +6,8 @@
 
 A script to patch the Proxmox VE subscription checking system, which removes the "No valid subscription" warning from the web interface.
 
+## BEFORE USING THE SCRIPT, PLEASE READ THE [LICENSE](./LICENSE) AND THE [DISCLAIMER](#-disclaimer) BLOCK
+
 ## 📋 Description
 
 This script automatically modifies Proxmox VE system files to emulate an active subscription:
