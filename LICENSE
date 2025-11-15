@@ -1,0 +1,32 @@
+Custom Disclaimer-Based License
+Copyright (c) 2025 Victor Collins
+
+Redistribution and use of this software, with or without modification, are permitted provided that the following conditions are met:
+
+1. **Disclaimer of Warranty and Liability**:
+   THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+2. **Restricted Use**:
+   This software is intended for educational, testing, and home lab purposes ONLY. It is not authorized for use in commercial environments or in any manner that violates the terms of service, license agreements, or legal requirements of third-party software, including but not limited to Proxmox VE.
+
+3. **No Support**:
+   The author does not provide any support, guarantees, or assistance for this software. Users are solely responsible for its use and any consequences arising from such use.
+
+4. **Attribution**:
+   Redistributions of the software, whether in source or binary form, must retain the original copyright notice, this license, and the accompanying disclaimer.
+
+5. **Prohibition of Misuse**:
+   Any use of this software for malicious purposes, unauthorized access, or violation of intellectual property rights is strictly prohibited.
+
+---
+
+**Full Disclaimer**
+
+- WARNING: This script modifies system files and is intended for advanced users familiar with the risks involved. Using this script may violate the terms of service or licensing agreements of third-party software, including Proxmox VE.
+- The author, Victor Collins, assumes no responsibility for any misuse, damage, or legal consequences arising from the use of this software.
+- By using this software, you agree to assume all risks and liabilities associated with its use.
+
+---
+
+Copyright (c) 2025 Victor Collins
+All rights reserved.
